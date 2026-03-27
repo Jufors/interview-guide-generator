@@ -1,0 +1,13 @@
+{
+  "name": "interview-guide-generator",
+  "version": "1.0.0",
+  "description": "根据研究目标和玩家类型，自动生成结构完整、问题精准的访谈提纲。支持概念测试/可用性测试/态度行为研究等多种类型。",
+  "main": "SKILL.md",
+  "keywords": ["user-research", "interview", "ux", "game", "skill"],
+  "author": "zhuzhu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jufors/interview-guide-generator"
+  }
+}
